@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Ajar Digital - Bahasa Inggris Kelas IX</title>
+
+    <link rel="icon" href="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/logo.png" type="image/png">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* General Styles */
+        body { font-family: 'Inter', sans-serif; transition: background-color 0.3s, color 0.3s; }
+        h1, h2, h3, h4 { font-family: 'Lora', serif; }
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+
+        /* Light Mode Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+        
+        /* Prose Styles */
+        .prose h3 { margin-top: 1.5em; margin-bottom: 0.5em; font-size: 1.25rem; font-weight: 600; }
+        .prose h4 { margin-top: 1.25em; margin-bottom: 0.5em; font-size: 1.1rem; font-weight: 600; }
+        .prose p { margin-bottom: 1em; line-height: 1.6; }
+        .prose ul { list-style-type: disc; margin-left: 1.5em; margin-bottom: 1em; }
+        .prose ol { list-style-type: decimal; margin-left: 1.5em; margin-bottom: 1em; }
+        .prose li { margin-bottom: 0.5em; }
+        .prose blockquote { border-left: 4px solid #cbd5e1; padding-left: 1em; margin-left: 0; font-style: italic; color: #475569; }
+        .prose table { width: 100%; border-collapse: collapse; margin-top: 1rem; margin-bottom: 1rem; }
+        .prose th, .prose td { border: 1px solid #e2e8f0; padding: 0.75rem; text-align: left; }
+        .prose th { background-color: #f8fafc; font-weight: 600; }
+
+        /* Dark Mode Styles */
+        .dark ::-webkit-scrollbar-track { background: #1e293b; }
+        .dark ::-webkit-scrollbar-thumb { background: #475569; }
+        .dark ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+        .dark body { background-color: #0f172a; color: #cbd5e1; }
+        .dark .bg-gradient-to-b { background-image: linear-gradient(to bottom, var(--tw-gradient-stops)); --tw-gradient-from: #1e293b; --tw-gradient-to: #0f172a; --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to, rgba(30, 41, 59, 0)); }
+        .dark .bg-white\/80 { background-color: rgba(30, 41, 59, 0.8); }
+        .dark .bg-white\/90 { background-color: rgba(30, 41, 59, 0.9); }
+        .dark .border-slate-200 { border-color: #334155; }
+        .dark .text-slate-800 { color: #e2e8f0; }
+        .dark .text-slate-900 { color: #f1f5f9; }
+        .dark .text-slate-500 { color: #94a3b8; }
+        .dark .text-slate-400 { color: #64748b; }
+        .dark .text-slate-600 { color: #94a3b8; }
+        .dark .text-slate-700 { color: #cbd5e1; }
+        .dark .hover\:bg-slate-100:hover { background-color: #334155; }
+        .dark .hover\:text-indigo-600:hover { color: #818cf8; }
+        .dark .bg-indigo-100 { background-color: #3730a3; }
+        .dark .text-indigo-700 { color: #e0e7ff; }
+        .dark .hover\:bg-indigo-50:hover { background-color: #312e81; }
+        .dark .hover\:text-indigo-700:hover { color: #c7d2fe; }
+        .dark .bg-gradient-to-br { background-image: linear-gradient(to bottom right, var(--tw-gradient-stops)); --tw-gradient-from: #4f46e5; --tw-gradient-to: #312e81; }
+        .dark .text-indigo-200 { color: #a5b4fc; }
+        .dark .prose th { background-color: #1e293b; }
+        .dark .prose th, .dark .prose td { border-color: #334155; }
+        .dark .prose blockquote { border-left-color: #475569; color: #94a3b8; }
+        .dark .bg-green-100 { background-color: #14532d; }
+        .dark .text-green-800, .dark .text-green-700 { color: #bbf7d0; }
+        .dark .bg-slate-100 { background-color: #334155; }
+        .dark .hover\:bg-slate-200:hover { background-color: #475569; }
+        .dark .accent-indigo-600 { accent-color: #818cf8; }
+        .dark .prose-invert { color: #d1d5db; }
+        .dark .prose-invert h2, .dark .prose-invert h3, .dark .prose-invert h4 { color: #f3f4f6; }
+        .dark .prose-invert a { color: #93c5fd; }
+        .dark .prose-invert blockquote { color: #a1a1aa; border-left-color: #52525b; }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-sky-50 via-sky-100 to-blue-200 text-slate-800">
+
+    <div class="flex flex-col md:flex-row min-h-screen">
+        <!-- Sidebar/Panel Navigasi -->
+        <aside class="w-full md:w-1/3 lg:w-1/4 bg-white/80 backdrop-blur-sm border-r border-slate-200 p-6 shadow-md md:shadow-none flex flex-col">
+            <div>
+                <h1 class="text-2xl font-bold text-slate-900 mb-2">Materi Ajar</h1>
+                <p class="text-sm text-slate-500 mb-6">Bahasa Inggris - Kelas IX Semester 1</p>
+                <nav id="navigation-menu" class="space-y-2 h-[calc(100vh-220px)] overflow-y-auto pr-2"></nav>
+            </div>
+            <div class="mt-auto pt-4 border-t border-slate-200 text-xs text-slate-400">
+                <p>Disusun oleh Anto Hartanto, S.Pd.</p>
+                <p>Sumber: Buku English for Nusantara untuk SMP/MTs Kelas IX</p>
+            </div>
+        </aside>
+
+        <!-- Panel Konten Utama -->
+        <main class="w-full md:w-2/3 lg:w-3/4 p-6 md:p-8 lg:p-10">
+            <!-- Tombol Kontrol Tampilan -->
+            <div class="w-full flex justify-end mb-4">
+                <div id="view-controls" class="flex gap-2">
+                    <button id="theme-toggle-btn" class="p-2 rounded-full bg-slate-200/50 dark:bg-slate-700/50 text-slate-600 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-600 transition-colors" title="Ganti Tema">
+                        <svg id="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+                        <svg id="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+                    </button>
+                    <button id="fullscreen-btn" class="p-2 rounded-full bg-slate-200/50 dark:bg-slate-700/50 text-slate-600 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-600 transition-colors" title="Layar Penuh">
+                        <svg id="fullscreen-icon-enter" xmlns="http://www.w3.org/2000/svg" 
+     class="h-5 w-5" fill="none" viewBox="0 0 24 24" 
+     stroke="currentColor" stroke-width="2">
+    <path stroke-linecap="round" stroke-linejoin="round" 
+          d="M4 4h6M4 4v6M20 4h-6M20 4v6
+             M4 20h6M4 20v-6M20 20h-6M20 20v-6" />
+</svg>
+                        <svg id="fullscreen-icon-exit" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="dashboard-view">
+                <div class="bg-gradient-to-br from-sky-500 to-indigo-600 rounded-xl p-8 mb-8 shadow-lg text-white relative overflow-hidden">
+                    <div class="absolute -right-10 -top-10 w-40 h-40 opacity-20">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-full h-full"></svg>
+                    </div>
+                    <div class="relative flex justify-between items-center">
+                        <div>
+                            <h2 class="text-3xl font-bold mb-2">Selamat Datang!</h2>
+                            <p class="text-indigo-200">Aplikasi Materi Ajar Digital Anda sudah siap digunakan.</p>
+                        </div>
+                        <div>
+                            <img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/logo.png" alt="Logo Sekolah" class="w-24 h-24 flex-shrink-0">
+                        </div>
+                    </div>
+                </div>
+                <div id="history-panel" class="bg-white/80 backdrop-blur-sm p-6 rounded-xl border border-slate-200 shadow-sm">
+                    <h3 class="text-xl font-semibold mb-4 text-slate-700">Histori Mengajar Terakhir</h3>
+                    <div id="history-content" class="text-slate-600">
+                        <p>Belum ada histori. Silakan pilih sebuah section dan tandai sebagai selesai.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="content-view" class="hidden">
+                 <button id="back-to-dashboard" class="mb-6 inline-flex items-center gap-2 text-sm text-slate-600 hover:text-indigo-600 transition-colors">
+                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" /></svg>
+                     Kembali ke Dashboard
+                 </button>
+                 <div id="content-display" class="bg-white/90 backdrop-blur-sm p-6 md:p-8 rounded-xl border border-slate-200 shadow-sm min-h-[75vh]"></div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // --- DATA MATERI AJAR (Sama seperti sebelumnya, tidak ditampilkan untuk keringkasan) ---
+        const bookData = [
+            {
+                "id": "ch0",
+                "title": "Chapter 0: The Beginning",
+                "units": [
+                    {
+                        "id": "ch0-u1",
+                        "title": "Dasar-Dasar Ungkapan",
+                        "sections": [
+                            { "id": "ch0-u1-s1", "title": "Section A: Classroom Language", "content": `<h3>Mari belajar cara menyampaikan berbagai ungkapan yang diperlukan di dalam kelas.</h3><p>Kalian mungkin pernah mendengar atau menggunakan ungkapan tersebut. Dalam beberapa kesempatan, guru di kelas akan menggunakan ungkapan-ungkapan berikut ini:</p><h4>Teacher Talk</h4><ul><li>We will learn how to … (Kita akan belajar mengenai …)</li><li>Would you pronounce the word “…”? (Bisakah kamu melafalkan kata “...”? )</li><li>How do you spell that? (Bagaimana cara mengejanya?)</li><li>How do you say “…” in English/Indonesian? (Apakah bahasa Inggris/Indonesia dari kata “...”? )</li><li>You are going to work in pairs. (Kalian akan bekerja berpasangan.)</li><li>You are going to work in a group of three / four. (Kalian akan bekerja bersama kelompok yang terdiri dari tiga/empat orang anggota.)</li><li>Open your book to page … . (Buka buku kalian halaman …)</li><li>Have you all finished? (Apakah kalian sudah selesai mengerjakan?)</li><li>Any question? (Ada yang mau ditanyakan?)</li><li>Do you get it? (Apakah kalian mengerti?)</li><li>Who would like to read … ? (Siapa yang mau membaca … )</li><li>Let’s check the answers. (Mari kita periksa jawabannya.)</li><li>Who would like to answer question number …? (Siapa yang mau menjawab pertanyaan nomor … ?)</li><li>Just a moment, please. (Tunggu sebentar.)</li><li>May I have your attention, please. (Perhatikan.)</li><li>Listen up, please. (Dengarkan.)</li><li>Have a look at … (Lihat …)</li></ul><h4>Student Talk</h4><p>Sebagai peserta didik, berikut ini adalah ungkapan-ungkapan yang dapat kalian gunakan di kelas:</p><ul><li>Could you repeat, please? (Bisakah diulangi?)</li><li>May I ask you a question? (Bolehkah saya bertanya?)</li><li>How should I pronounce “…”? (Bagaimana cara mengucapkan … ?)</li><li>How do you pronounce this word? (Bagaimana cara mengucapkan kata ini?)</li><li>Would you give us an example? (Apakah bisa diberi contoh?)</li><li>Would you spell the word for me, please? (Apakah bisa membantu cara mengejanya?)</li><li>Could you explain a little bit more about that? (Bisakah dijelaskan lagi tentang hal tersebut?)</li><li>When is the homework due? (Kapan pekerjaan rumahnya dikumpulkan?)</li><li>Could you speak more slowly? (Bisakah diulangi lebih pelan?)</li><li>Could you speak more loudly? (Bisakah diulangi lebih keras?)</li><li>What page are we on? (Sekarang kita belajar di halaman berapa?)</li><li>Can I answer the question? (Bolehkah saya menjawab pertanyaannya?)</li><li>Can you help me, please? (Bisakah membantu saya?)</li></ul>` },
+                            { "id": "ch0-u1-s2", "title": "Section B: Exclamation", "content": `<h3>Exclamation merupakan ungkapan yang digunakan untuk mengungkapkan perasaan secara spontan.</h3><ul><li>How brave! (Sungguh berani!)</li><li>How genius! (Sungguh jenius!)</li><li>How brilliant! (Sungguh brilian!)</li><li>You are very kind! (Kamu baik sekali!)</li><li>What a funny game! (Alangkah lucunya permainan itu!)</li><li>What a fun way to learn! (Alangkah menyenangkannya cara belajar ini!)</li><li>Awesome! (Luar biasa!)</li><li>Oh, no! (Oh tidak!)</li><li>Look! (Lihat!)</li></ul>` },
+                            { "id": "ch0-u1-s3", "title": "Section C: Measurement", "content": `<h3>Berikut adalah satuan ukuran yang dapat kamu gunakan untuk menyatakan pengukuran.</h3><ul><li>Kilogram (kg/kgs) - Untuk mengukur berat</li><li>Centimeter (cm/cms) - Untuk mengukur panjang</li><li>Year - Untuk mengukur waktu (tahun)</li><li>Rupiah - Untuk mengukur harga dengan mata uang Indonesia</li></ul><h4>Contoh dalam kalimat:</h4><ul><li>“I bought 1 kg eggs for thirty thousand rupiah.”</li><li>“I bought 3 cm heels for a hundred thousand rupiah.”</li><li>“I have 1000 grams of gold.”</li><li>“A dog can live up to 20 years.”</li></ul>` },
+                            { "id": "ch0-u1-s4", "title": "Section D: Expressions of Surprise and Disbelief", "content": `<h3>Ungkapan-ungkapan berikut ini dapat kamu gunakan untuk menunjukkan rasa kaget atau tidak percaya.</h3><table><thead><tr><th>Expressing surprise</th><th>Example of responses</th></tr></thead><tbody><tr><td>Really? (Benarkah?)</td><td>Positively! ( Iya!)</td></tr><tr><td>Are you serious? (Apa kamu serius?)</td><td>I’m serious (Saya serius)</td></tr><tr><td>You must be kidding! (Kamu pasti bercanda)</td><td>"No, I am not" (Tidak, saya tidak bercanda)</td></tr><tr><td>Wow! What a surprise! (Wow! Sangat mengejutkan!)</td><td>Is it for real? (Sungguh?)</td></tr><tr><td>Is that so? (Apakah begitu?)</td><td>"Yes, that is!" (Iya)</td></tr><tr><td>How surprising! (Betapa mengejutkan!)</td><td>Yup! (Iya)</td></tr><tr><td>Incredible! (Luar biasa!)</td><td>It is (Iya)</td></tr><tr><td>That is amazing! ( Itu sangat luar biasa!)</td><td>It is (Iya)</td></tr></tbody></table>` },
+                            { "id": "ch0-u1-s5", "title": "Section E: Expressions of Agreement", "content": `<h3>Ungkapan-ungkapan berikut ini dapat kamu gunakan untuk mengungkapkan kesetujuan.</h3><ul><li>I agree with you! (Saya setuju denganmu!)</li><li>I couldn’t agree more! (Saya sangat setuju denganmu!)</li><li>I was going to say that! (Saya baru saja mau bicara seperti itu!)</li><li>Absolutely! (Sangat!)</li><li>Exactly! (Tepat!)</li><li>That’s so true! (Itu benar!)</li><li>That’s right! (Betul sekali!)</li><li>That’s for sure! (Itu sudah pasti!)</li></ul>` },
+                            { "id": "ch0-u1-s6", "title": "Section F: Question Tags", "content": `<h3>Dengan question tag, kita dapat memastikan atau mengkonfirmasi suatu ungkapan dengan bentuk pertanyaan pendek sebagaimana contoh-contoh berikut:</h3><ul><li>…, is it/she/he?</li><li>…, isn’t it/she/he?</li><li>…, was it/she/he?</li><li>…, wasn’t it/she/he?</li><li>…, do you?</li><li>…, don’t you?</li><li>…, does he/she/it?</li><li>…, doesn’t he/she/it?</li><li>…, will you?</li><li>…, won’t you?</li><li>…, can you?</li><li>…, can’t you?</li></ul><h4>Contoh:</h4><ul><li>It isn’t real, is it?</li><li>It is wonderful, isn’t it?</li><li>She wasn’t there, was she?</li><li>She was cooking, wasn’t she?</li><li>You don’t go to school, do you?</li><li>You study English, don’t you?</li><li>He doesn’t like vegetables, does he?</li><li>He watches cartoons, doesn’t he?</li><li>You won’t play, will you?</li><li>You will come, won’t you?</li><li>You can’t open it, can you?</li><li>You can write it, can’t you?</li><li>The trip to Lestari National Park yesterday was fun, wasn’t it?</li><li>This is Banjarmasin, isn’t it?</li></ul>` },
+                            { "id": "ch0-u1-s7", "title": "Section G: Expressions of Wish", "content": `<h3>Wish dan hope memiliki arti yang hampir sama, yaitu untuk menyatakan pengharapan.</h3><p>Yang membedakan adalah, wish biasanya digunakan untuk menyatakan pengharapan yang tidak mudah atau tidak mungkin untuk diwujudkan. Sedangkan hope biasanya digunakan untuk menyatakan pengharapan yang bisa atau sangat mungkin terjadi.</p><ul><li>I wish … (Aku harap …)</li><li>I hope … (Aku harap …)</li></ul><h4>Contoh:</h4><ul><li>I wish I had not missed that place. (but I did)</li><li>I wish I could stay here longer. (but I can’t)</li><li>I wish I had gotten my breakfast. (but I didn’t)</li><li>I hope you pass the examination.</li><li>I hope I can read that book.</li></ul>` },
+                            { "id": "ch0-u1-s8", "title": "Section H: Adjective ending in -ish", "content": `<h3>Dalam Bahasa Inggris, ada beberapa adjectives atau kata sifat yang berakhiran -ish.</h3><p>Adjectives atau kata sifat yang demikian memiliki arti “ke-an”.</p><ul><li>Red → Reddish (kemerah-merahan)</li><li>Purple → Purplish (keungu-unguan)</li><li>Green → Greenish (kehijau-hijauan)</li><li>Child → Childish (kekanak-kanakan)</li></ul><h4>Contoh:</h4><ul><li>It’s a reddish-brown monkey</li><li>I like her purplish dress</li><li>He has a greenish eyes</li><li>He is a childish boy</li></ul>` },
+                            { "id": "ch0-u1-s9", "title": "Section I: Expressions of Sympathy", "content": `<h3>Ungkapan simpati kita gunakan untuk menunjukkan kepedulian pada teman atau keluarga yang sedang bersedih atau mengalami masa-masa sulit.</h3><p>Berikut adalah beberapa ungkapan simpati yang dapat kita gunakan dengan tepat:</p><ul><li>Oh, I’m sorry to hear that. (Saya turut prihatin.)</li><li>Oh, no! I hope that you’re feeling better soon. (Oh tidak! Saya harap kamu akan segera merasa lebih baik.)</li><li>Take care. (Hati-hati/jagalah dirimu.)</li><li>You’ve got this. (Kamu bisa.)</li><li>I’ve got your back. (Saya mendukungmu.)</li><li>Please accept my condolences. (Saya turut berbela sungkawa.)</li><li>I was deeply saddened to learn the news. (Saya ikut berduka mendengar berita tersebut.)</li></ul>` },
+                            { "id": "ch0-u1-s10", "title": "Section J: Intensifier", "content": `<h3>Intensifier digunakan untuk memberikan keterangan tentang intensitas sesuatu.</h3><p>Intensifier biasanya ditempatkan sebelum kata sifat, kata keterangan, atau kata kerja yang dimodifikasi, meskipun ada beberapa pengecualian. Berikut merupakan beberapa contoh intensifier:</p><table><thead><tr><th>Intensifier</th><th>Arti</th><th>Contoh Kalimat</th></tr></thead><tbody><tr><td>Very</td><td>(Sangat)</td><td>I’m very hungry</td></tr><tr><td>Quite</td><td>(Lumayan)</td><td>It’s quite big</td></tr><tr><td>Totally</td><td>(Benar-benar)</td><td>I’m totally tired</td></tr><tr><td>Completely</td><td>(Benar-benar)</td><td>I’m completely confused</td></tr><tr><td>Highly</td><td>(Sangat)</td><td>I highly recommend it</td></tr><tr><td>Entirely</td><td>(Seluruhnya/Sangat)</td><td>It’s entirely different</td></tr><tr><td>Absolutely</td><td>(Sangat)</td><td>You’re absolutely right</td></tr><tr><td>Almost</td><td>(Hampir)</td><td>We’re almost there</td></tr></tbody></table>` },
+                            { "id": "ch0-u1-s11", "title": "Section K: Transition signals", "content": `<h3>Transition signals merupakan kata atau frasa penghubung dua kalimat.</h3><p>Berikut ini adalah contoh-contoh transition signals yang sering kita jumpai:</p><table><thead><tr><th>Transition Signals</th><th>Arti</th><th>Contoh Kalimat</th></tr></thead><tbody><tr><td>Before</td><td>(Sebelum)</td><td>"Before going to school, I take a bath. I pray before going to sleep."</td></tr><tr><td>The next day</td><td>(Hari berikutnya)</td><td>"I went early the next day. On the next day, I go to sleep late."</td></tr><tr><td>After</td><td>(Setelah)</td><td>I’ll be fine after we rest for a little bit.</td></tr><tr><td>Hence</td><td>(Oleh karena itu)</td><td>"My mother forgot to bring the key. Hence, I have to wait a little bit longer."</td></tr><tr><td>However</td><td>(Namun)</td><td>"The building was there. However, it was broken."</td></tr><tr><td>But</td><td>(Tapi)</td><td>It’s raining but I don’t bring my umbrella.</td></tr><tr><td>On the other hand</td><td>(di sisi lain)</td><td>"My mother likes beef. On the other hand, my sister likes chicken."</td></tr><tr><td>Then</td><td>(Kemudian)</td><td>"Then, I wash the dishes."</td></tr></tbody></table>` },
+                            { "id": "ch0-u1-s12", "title": "Section L: Expressions of disappointment", "content": `<h3>Beberapa ungkapan dalam Bahasa Inggris dapat digunakan untuk menunjukkan kekecewaan.</h3><p>Berikut adalah contoh-contoh ungkapan yang dapat digunakan untuk menunjukkan kekecewaan:</p><ul><li>Unfortunately, … (Sayangnya, …)</li><li>What a pity! (Sayang sekali!)</li><li>If only I played soccer well. (Kalau saja saya bermain sepak bola dengan baik.)</li><li>Why didn’t they finish on time? (Mengapa mereka tidak selesai tepat waktu?)</li><li>That’s too bad. (Sayang sekali.)</li><li>That’s so disappointing! (Sungguh sangat mengecewakan!)</li></ul>` },
+                            { "id": "ch0-u1-s13", "title": "Section M: Comparatives", "content": `<h3>Comparative adalah ungkapan yang digunakan untuk menunjukkan perbandingan antara dua hal yang berbeda.</h3><p>Berikut adalah contoh-contoh ungkapan yang menggunakan comparative:</p><table><thead><tr><th>Comparatives</th><th>Contoh Kalimat</th></tr></thead><tbody><tr><td>Darker (Lebih gelap)</td><td>The tunnel is darker than the cave.</td></tr><tr><td>Bigger  (Lebih besar)</td><td>His cat is bigger than my dog.</td></tr><tr><td>Funnier  (Lebih lucu)</td><td>Mike is funnier than Isaac.</td></tr><tr><td>More boring  (Lebih membosankan)</td><td>This book is more boring than the last one.</td></tr><tr><td>More exciting (Lebih menyenangkan)</td><td>This event is more exciting than the one last year.</td></tr><tr><td>Better (Lebih baik)</td><td>You dance better than I do.</td></tr><tr><td>Prettier (Lebih cantik)</td><td>The view of the mountains is prettier here.</td></tr><tr><td>More expensive (Lebih mahal)</td><td>This restaurant is more expensive than that cafe.</td></tr><tr><td>Cheaper  (Lebih murah)</td><td>My scooter is cheaper than hers.</td></tr></tbody></table>` },
+                            { "id": "ch0-u1-s14", "title": "Section N: Superlatives", "content": `<h3>Superlative adalah kata sifat atau kata keterangan yang menunjukkan bahwa suatu hal merupakan yang paling di antara hal lain sebagai pembandingnya.</h3><p>Misalnya untuk mengungkapkan bahwa sesuatu merupakan hal yang ‘paling banyak’ atau ‘paling sedikit’. Berikut adalah contoh-contoh ungkapan yang menggunakan superlative:</p><table><thead><tr><th>Superlatives</th><th>Contoh Kalimat</th></tr></thead><tbody><tr><td>The most (Paling)</td><td>Apple is the most delicious fruit for me.</td></tr><tr><td>The eldest (Tertua)</td><td>Martha is the eldest of the four sisters.</td></tr><tr><td>The best (Terbaik)</td><td>Today I had the best time learning English.</td></tr><tr><td>The weirdest (Teraneh)</td><td>That must be the weirdest play ever written.</td></tr><tr><td>The fastest (Tercepat)</td><td>Justin is the fastest runner on the track team.</td></tr><tr><td>The smallest (Terkecil)</td><td>Mercury is the smallest planet in the solar system.</td></tr><tr><td>The biggest (Terbesar)</td><td>Blue whale is the biggest animal in the world.</td></tr><tr><td>The brightest (Paling terang)</td><td>Sirius is the brightest star in the sky.</td></tr></tbody></table>` },
+                            { "id": "ch0-u1-s15", "title": "Section O: Phrasal Verbs", "content": `<h3>Phrasal verbs adalah frasa yang terdiri dari kata kerja dan adverb atau preposition.</h3><p>Phrasal verbs banyak dijumpai dalam percakapan sehari-hari dan bersifat informal. Berikut adalah contoh-contoh ungkapan yang menggunakan phrasal verbs:</p><table><thead><tr><th>Phrasal Verbs</th><th>Arti</th><th>Contoh Kalimat</th></tr></thead><tbody><tr><td>Picked up</td><td>(Jemput)</td><td>Uncle Joe picked us up from the hotel</td></tr><tr><td>Woke up</td><td>(Bangun)</td><td>We woke up early this morning</td></tr><tr><td>Looking forward to</td><td>(Menantikan)</td><td>I am looking forward to seeing you.</td></tr><tr><td>Come on</td><td>(Ayo)</td><td>"Come on, we’ll be late."</td></tr><tr><td>Broke in</td><td>(Menerobos masuk)</td><td>The thieves broke in and stole all the equipment.</td></tr><tr><td>Let down</td><td>(Mengecewakan)</td><td>You would never let any of your friends down.</td></tr><tr><td>Clean up</td><td>(Membersihkan)</td><td>Her boss said she had to either clean up or find a new job.</td></tr><tr><td>Count on</td><td>(Mengandalkan)</td><td>"If I make a mistake, I can count on my friends to warn me."</td></tr><tr><td>Find out</td><td>(Menemukan)</td><td>We’ll have to wait until the next TV episode to find out who the killer is.</td></tr><tr><td>Hand in</td><td>(Menyerahkan)</td><td>The teacher wants us to hand in our essays through email.</td></tr></tbody></table>` }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "ch1",
+                "title": "Chapter 1: Exploring Fauna of Indonesia",
+                "units": [
+                    {
+                        "id": "ch1-u1",
+                        "title": "Unit 1: Bekantan",
+                        "sections": [
+                            { "id": "ch1-u1-s1", "title": "Section 1 - Say What You Know", "content": `<h3>Look at the picture and answer the questions that follow.</h3><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/bekantan.jpeg" width="50%"><h4>Questions:</h4><ol><li>What animal is it?</li><li>What do you know about this animal?</li><li>Can you name other animals native to Indonesia’s wildlife?</li></ol><h4>Word Box</h4><ul><li>native (to): berasal/khas (dari)</li><li>wildlife: margasatwa</li></ul>` },
+                            { "id": "ch1-u1-s2", "title": "Section 2 - Listening", "content": `<h4>a. Listen to Audio 1.1. Andre and Monita are talking about Bekantan’s physical features. Then, fill in the gaps. See the Word Box.</h4><h4><audio controls class="w-full mt-2" src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/Chapter%201%20_%20Unit%201%20_%20Section%202a%20_%20Audio%201.1%20_%20Part%201.mp3"></h3><iframe src="https://docs.google.com/gview?url=https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/English%20for%20Nusantara-Worksheet%20Kelas%209-1.pdf&embedded=true" width="100%" height="600px" style="border: none;"></iframe></h4><h4>Word Box</h4><ul><li>pardon: maaf (mohon diulangi)</li><li>primate: hewan primata</li><li>weight: berat badan</li><li>height: tinggi badan</li><li>tail: ekor</li><li>interesting: menarik</li><li>reddish-brown: (berwarna) coklat kemerahan</li><li>scientific name: nama ilmiah</li></ul><ol><li>Bekantan is a reddish-brown monkey with a long and big nose.</li><li>Its ________ is about 6-22 kilograms.</li><li>Its height is around ____ to ____ cm.</li><li>________ _________ means a long-nosed monkey.</li><li>Bekantan is a type of ________.</li><li>Its scientific name is ________ __________.</li></ol><h4>b. Listen to Audio 1.2. Andre and Monita are talking about the habitat of Bekantan. Then, read statements in Worksheet 1.2. Write T if the statement is true and F if it is false. See the Word Box.</h4><h4><audio controls class="w-full mt-2" src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/Chapter%201%20_%20Unit%201%20_%20Section%202b%20_%20Audio%201.2%20_%20Part%202.mp3"></h3><iframe src="https://docs.google.com/gview?url=https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/English%20for%20Nusantara-Worksheet%20Kelas%209-2.pdf&embedded=true" width="100%" height="600px" style="border: none;"></iframe></h4><h4>Word Box</h4><ul><li>mangrove: hutan mangruf</li><li>rainforest: hutan hujan tropis</li><li>specifically: terutama</li></ul><h4>c. Listen to the Audio 1.3. Andre and Monita are talking about Bekantan’s Behaviors and diet. While listening, look at Comic Strip 1.3, then circle the correct word you hear in the brackets. See the Word Box.</h4><h4><audio controls class="w-full mt-2" src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/Chapter%201%20_%20Unit%201%20_%20Section%203a%20_%20Audio%201.3%20_%20Part%203.mp3"></h3><iframe src="https://docs.google.com/gview?url=https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/English%20for%20Nusantara-Worksheet%20Kelas%209-3.pdf&embedded=true" width="100%" height="600px" style="border: none;"></iframe></h4><h4>Word Box</h4><ul><li>go down: turun</li><li>hang: menggelantung; bergelantung(an)</li><li>consume: mengonsumsi; memakan</li><li>limbs: tangan dan kaki</li><li>membrane: selaput</li></ul><h4>d. Listen to Audio 1.4. Andre and Monita are talking about Bekantans’ predators. Then, put the Bekantans’ predators and threats in the order that you hear them in the dialog. See the Word Box.</h4><h4><audio controls class="w-full mt-2" src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/Chapter%201%20_%20Unit%201%20_%20Section%203c%20_%20Audio%201.4%20_%20Part%204.mp3"></h3><iframe src="https://docs.google.com/gview?url=https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/English%20for%20Nusantara-Worksheet%20Kelas%209-4.pdf&embedded=true" width="100%" height="600px" style="border: none;"></iframe></h4><h4>Word Box</h4><ul><li>predator: pemangsa</li><li>destruction: perusakan</li><li>disappear: menghilang; punah; hancur</li><li>endangered: terancam punah</li><li>up to: hingga</li></ul>` },
+                            { "id": "ch1-u1-s3", "title": "Section 3 - Fun Fact", "content": `<h3>Can you guess how Bekantans use their nose?</h3><p>They use their long and big nose to attract mates. They use it to impress females or to intimidate rival males. The other unique characteristic of Bekantans is that they can swim. They do this to escape their predators such as crocodiles and cross rivers to find food.</p>` },
+                            { "id": "ch1-u1-s4", "title": "Section 4 - Language Focus", "content": `<h4>a. Noun Groups</h4><p>Study the following explanation about how to describe the characteristics of an animal. Then, do the exercise that follows. Number 1 has been done as an example.</p><p>To give more information about an animal, we can use a noun group. Take a look at these examples: </p><p> </h4><ul><li> A long-nosed monkey</li><li>A reddish-brown monkey</p><p>A noun group is a group of words around a noun or a headword. It contains a main noun (e.g. A monkey). The other words in the noun group such as long-nosed, reddish-brown are adjectives. They tell more about the main noun. We write the adjectives before the noun.</p><h4>Word Box</h4><ul><li>neck: leher</li><li>intelligence: kecerdasan</li><li>mammal: hewan beranak, mamalia</li><li>bluish white: putih kebiru-biruan</li><li>graying black: hitam keabu-abuan</li><li>featherless patch: kulit tak berbulu</li><li>bamboo shoots: tunas bambu; rebung</li></ul>` },
+                            { "id": "ch1-u1-s5", "title": "Section 5 - Your Turn: Listening", "content": `<h4>Listen to Audio 1.5. You will hear information reports about two animals.</h4><p>Complete worksheet with the information you hear from Audio 1.5. After you finish, compare your answers with your classmates.</p><h4><audio controls class="w-full mt-2" src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/Chapter%201%20_%20Unit%201%20_%20Section%205%20_%20Audio%201.5.mp3"></h3><iframe src="https://docs.google.com/gview?url=https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/English%20for%20Nusantara-Worksheet%20Kelas%209-5.pdf&embedded=true" width="100%" height="600px" style="border: none;"></iframe></h4><h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/ws%201.6.jpg"></h4><h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/ws%201.6.2.jpg"></h4><h4>Word Box</h4><ul><li>branches: dahan pohon</li><li>lychee: leci</li><li>mangosteen: manggis</li><li>figs: buah ara</li><li>holes: lubang</li><li>feather: bulu</li><li>habitat loss: kerusakan habitat</li><li>illegal hunting: Perburuan liar</li><li>featherless patch: area kulit tak berbulu</li><li>conservation programs: program konservasi/pelestarian</li></ul>` },
+                            { "id": "ch1-u1-s6", "title": "Section 6 - Fun Time: What Animal Am I?", "content": `<h3>What animal am I?</h3><p>Your teacher will tape an animal card to your back. Stand up and ask each classmate one yes/no question to find out what animal it is. After asking a question to each classmate, sit down and guess the animal.</p>` },
+                            { "id": "ch1-u1-s7", "title": "Section 7 - Enrichment", "content": `<h3>Make a voice note</h3><p>Record your voice while reading the monolog script you have learned in this unit. Listen to Audio 1.5 in Section 5 as an example.</p><p>Then, send your voice note to your class group chat or to your teacher privately.</p><h4><audio controls class="w-full mt-2" src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/Chapter%201%20_%20Unit%201%20_%20Section%205%20_%20Audio%201.5.mp3"></h4>` }
+                        ]
+                    },
+                    {
+                        "id": "ch1-u2",
+                        "title": "Unit 2: Orangutan and Gorilla",
+                        "sections": [
+                            { "id": "ch1-u2-s1", "title": "Section 1 - Say What You Know", "content": `<img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/gorila%20dan%20orangutan.png" width="45%"><h4>Questions:</h4><ol><li>Which one is an orangutan? And, which one is a gorilla? Picture A or Picture B?</li><li>Do you think they have the same size?</li><li>Look at their facial features, are they similar?</li><li>Do they have the same colors?</li></ol>` },
+                            { "id": "ch1-u2-s2", "title": "Section 2 - Reading", "content": `<h4>a. Mind Map of Orangutan.</h4><ul><li>Origin: Borneo and Sumatra</li><li>Size: a male orangutan is bigger than the female</li><li>Physical traits: brown hair, no tail, strong arms</li><li>Behaviors: live with family groups, live in tree branches, eat fruits,</li><li>Threats: deforestation</li></ul><h4>b. Read the text and answer the questions that follow.</h4><p>Orangutans are great apes from Indonesia. Orangutan means man of the forest. They live in Sumatra and Borneo. The scientific name of Orangutan from Northern Sumatra is Pongo Abelii and the scientific name of Orangutan from Borneo is Pongo Pygmaeus.</p><p>Orangutans have big bodies. A male orangutan can be more than 100 kilograms and can be quite tall. His height can be up to 150 centimeters tall. Female orangutans are smaller and shorter than the males. A mature female orangutan’s weight is about 40 kilograms. Her height is about 120 centimeters tall.</p><p>Orangutans have reddish brown hair. Unlike monkeys, they do not have tails. They have strong arms. They use their arms to swing between branches.</p><p>Orangutans live with their small family groups. They usually live in the tree branches where they build their nests. Orangutans’ favorite food is fruits. They also eat insects, honey, bird eggs, bark, and plants. They sometimes eat meat too. When they are thirsty, they sometimes drink the water from holes in the tree branches.</p><p>Orangutans are an endangered species because their habitat is threatened by people doing deforestation. The number of Bornean orangutans around 2017 was estimated at about 104,000 and the Sumatran orangutans about 7,500.</p><blockquote>Apes and monkeys are two different animals. The first and easiest way to know the difference is by observing the absence or presence of their tails. Monkeys have tails while apes don’t. The second thing that we can observe is their body shape. Apes’ body shape is similar to humans’. They have larger and heavier bodies than monkeys. Third, we can teach apes to use sign language and technology to communicate with people.</blockquote>` },
+                            { "id": "ch1-u2-s3", "title": "Section 3 - Language Focus", "content": `<h4>a. Study the following expressions about how to define an animal.</h4><p>First, we can use have or has to describe certain features that belong to an animal, for example:</p><ul><li>A gorilla has black fur.</li><li>An orangutan has black eyes.</li><li>Orangutans and gorillas have long arms.</li></ul><p>Note that have follows a plural subject and has follows a singular subject.</p><p>Second, we use possessive adjectives to express the features of an animal, for example:</p><ul><li>Gorilla’s fur is black</li><li>Orangutans and gorillas’ legs are long.</li></ul><h4>b. Fill in the blanks with suitable expressions of have or has.</h4><ol><li>Gorillas ___________ long arms.</li><li>Bekantan ___________ unique shape of nose.</li><li>Gorillas and orangutans ___________ similar body sizes.</li><li>Different from orangutans, gorillas ___________ black skin.</li><li>An orangutan ___________ reddish brown hair.</li></ol><h4>Table 1.2 Possessive adjectives</h4><table><thead><tr><th>Subject</th><th>Possessive Adjective</th></tr></thead><tbody><tr><td>I</td><td>My</td></tr><tr><td>You</td><td>Your</td></tr><tr><td>We</td><td>Our</td></tr><tr><td>They</td><td>Their</td></tr><tr><td>He</td><td>His</td></tr><tr><td>She</td><td>Her</td></tr><tr><td>It</td><td>Its</td></tr></tbody></table><p>In first example, the subject is singular. So, we add apostrophe+s (‘s) after the subject. In second example, the subject is plural and ends with an ‘s’, so the possessive is formed by adding an apostrophe after the ‘s’. No additional ‘s’ is necessary.</p><p>Note that we can change the underlined expressions into:</p><ul><li>Its fur is black.</li><li>Their legs are long.</li></ul><p>Depending on the subject, possessive adjectives can take different forms. Look at the table:</p><h4>c. Fill in the blanks with the suitable possessive adjectives.</h4><p>Galang and 1) his friends are writing a report about the life of Gorillas and Orangutans. Galang divides the task for 2) __________ friends. Monita’s task is to find information about Gorillas. 3) __________ notes are about the physical appearance of a gorilla. Andre and Pipit work together to find information about orangutans. 4) __________ task is to take notes about the physical appearance of orangutans. Galang is the captain of the group. 5) __________ task is to collect all of the information and write them as a report. Galang and 6) __________ friends should submit their report on Monday.</p>` },
+                            { "id": "ch1-u2-s4", "title": "Section 4 - Viewing", "content": `<h4>Study the information about orangutans in Indonesia below. Then, answer the questions.</h4><h4>Questions:</h4><ol><li>What year is the report from?</li><li>What are the four species of Orangutan in Indonesia?</li><li>What species has the biggest population?</li><li>Where do each species live?</li><li>What are the threats of the Orangutan population?</li><li>What are the strategies to prevent the threats?</li></ol><h4>Table 1.3 Orangutan species, threats, and conservation strategies</h4><table><thead><tr><th>Orangutan species</th><th>Threats</th><th>Conservation Strategies</th></tr></thead><tbody><tr><td>p. abelii</td><td>Habitat conversion into plantation and infrastructure</td><td>Forest management</td></tr><tr><td></td><td></td><td>Law enforcement</td></tr><tr><td></td><td></td><td>Better landscape planning</td></tr><tr><td>p.p. morio</td><td>Habitat conversion into farming</td><td>Law enforcement for farming</td></tr><tr><td>p.p. pygmaeus</td><td>Habitat conversion into farming</td><td>Law enforcement for farming</td></tr><tr><td>p.p.wuembii</td><td>Forest fire</td><td>Forest management</td></tr></tbody></table>` },
+                            { "id": "ch1-u2-s5", "title": "Section 5 - Your Turn: Reading", "content": `<h4>a. Read the words. Discuss the meanings of the words with your classmates. You can also check your dictionary.</h4><p>vegetarianstropicalscientificbecomedecreasehaveliveeat</p><h4>b. Read and fill in the blanks with the words in 5a.</h4><h3>Gorillas</h3><p>Gorillas are the largest apes in the world. Gorillas are our closest cousins because they share 98.3% of their genetic code with humans. Their __________ name is Gorilla beringei beringei.</p><p>Gorillas have broad shoulders and chests, human-like hands, small eyes, and hairless faces. They __________ black skin and hair. Their nostrils are large. Gorillas have behaviors and also emotions. They can laugh and show their sadness.</p><p>Gorillas only live in __________ forests of Africa. We can find gorillas in the rain forests of Cameroon and Congo.</p><p>Gorillas are __________. They eat leaves, shoots, and stalks. They also sometimes __________ fruits.</p><p>Gorillas __________ in a family group of 6 until 30. The group is led by a group leader. The leader is called a silverback. The leader is a male gorilla who will be a leader for years.</p><p>The females __________ mature when they are seven until eight years old. Gorillas give birth to only one baby every four to six years. It makes the gorilla’s population __________ every year. They are now endangered species.</p>` },
+                            { "id": "ch1-u2-s6", "title": "Section 6 - Fun Time", "content": `<h4>Play a board game (passive voice, possessive adjective). Follow the instructions below.</h4><ol><li>Prepare a dice and some tokens.</li><li>Get yourselves in groups of five.</li><li>With your group members, take turns rolling the dice.</li><li>Move your tokens and do the instruction in every question.</li><li>If your team cannot do the instruction in the box, you must go back to your previous box.</li><li>The winner is the first group that reaches the finish box.</li></ol>` },
+                            { "id": "ch1-u2-s7", "title": "Section 7 - Enrichment", "content": `<h4>Find one animal that you have talked about in Unit 1.</h4><ol><li>Make the list of features of an animal such as the physical appearance, habitat, behavior, diet and predator.</li><li>Prepare Powerpoint slides for your presentation. If you can’t access Powerpoint, you may create a poster.</li><li>Report the result to the class</li></ol>` }
+                        ]
+                    },
+                    {
+                        "id": "ch1-u3",
+                        "title": "Unit 3: Indonesian Birds",
+                        "sections": [
+                            { "id": "ch1-u3-s1", "title": "Section 1 - Say What You Know", "content": `<h4>Pay attention to the pictures, then answer the questions that follow.</h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/galang%20VR.png"><h4>Questions:</h4><ol><li>What is Galang wearing?</li><li>Do you know how it works?</li><li>What does he see through the device?</li><li>Do you know the names of each bird?</li><li>Do you know where they are from?</li><li>Can you make a short description of each bird?</li></ol>` },
+                            { "id": "ch1-u3-s2", "title": "Section 2 - Listening", "content": `<h4>a. Listen to Audio 1.6. Galang, Andre, Monita, and Pipit are watching some birds using a Virtual Reality (VR) headset. They bring their notebooks, and pens. Listen to them talking about the birds that they observe. Then, answer the questions.</h4><h4><audio controls class="w-full mt-2" src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/Chapter%201%20_%20Unit%203%20_%20Section%202a%20_%20Audio%201.6.mp3"></h3><iframe src="https://docs.google.com/gview?url=https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/English%20for%20Nusantara-Worksheet%20Kelas%209-6.pdf&embedded=true" width="100%" height="600px" style="border: none;"></iframe></h4><h4>Questions:</h4><ol><li>What birds are they watching in the forest?</li><li>What is the color of the bird’s neck?</li><li>Where is the bird’s nest?</li><li>What is a casque?</li><li>Why do the birds now become critically endangered?</li></ol>` },
+                            { "id": "ch1-u3-s3", "title": "Section 3 - Reading", "content": `<h4>a. Mind Map of Cendrawasih.</h4><ul><li>Origin: Eastern Indonesia, Papua New Guinea and Eastern Australia</li><li>Diet: fruits and arthropods</li><li>Physical traits: bright blue, yellow, scarlet, and green feathers. The males’ tails are longer than the females’.</li><li>Threats: natural devastation and illegal hunting, reproduction cycle</li></ul><h4>b. Read the text and answer the questions that follow.</h4><h3>Cendrawasih</h3><p>Cendrawasihs or the birds of paradise are from the family of Paradisaeidae. These birds are easily recognized by their bright blue, yellow, scarlet, and green feathers. The males’ tails are longer than the females’. Their tails are known as wires or streamers.</p><p>Birds of Paradise live in Eastern Indonesia, Papua New Guinea and Eastern Australia. The diet of these birds are fruits and arthropods.</p><p>The natural devastation and illegal hunting make Cenderawasih an endangered species. Their reproduction cycle also makes the preservation difficult as they only produce one until two eggs.</p>` },
+                            { "id": "ch1-u3-s4", "title": "Section 4 - Language Focus", "content": `<h4>Study the following explanation about how to emphasize an action in a sentence. Then, choose the correct form of the verb in brackets.</h4><p>When we talk about facts or events, we sometimes want to emphasize the action rather than who is doing the action. It means that the action is more important than the doer. We use passive voice to show interest in the person or object that experiences an action. Look at the examples:</p><ul><li>Orangutans’ habitat is threatened by people doing deforestation.</li><li>The number of Bornean orangutans is now estimated at about 104,000 and the Sumatran orangutans about 7,500.</li><li>Bekantan is used as the icon of Banjarmasin, South Kalimantan.</li><li>Bekantans are grouped as arboreal animals.</li></ul><h4>a. Choose the correct answer.</h4><ol><li>Bekantan is (find/found) in Kalimantan.</li><li>The leaves are (eat/eaten) by Bekantans.</li><li>Water is (drink/drunk) from holes between tree branches by orangutans.</li><li>The presentation script about Bekantan is (prepare/prepared) by Monita and Andre</li><li>Gorillas are (predict/predicted) to be extinct in 10 years.</li></ol><h4>b. Change the sentences into passive and then compare your sentences with one of your classmate’s.</h4><ol><li>Monita reads a book about bekantan.</li><li>Helmeted hornbills feed their chicks.</li><li>Pipit takes a notebook when she does the bird watch.</li><li>Some people hunt helmeted hornbills.</li><li>Bekantan sometimes consumes fruits.</li></ol><blockquote>What is bird watching exactly? It is an activity where birds are observed for the purpose of recreation or science. People who like birdwatching are called birders. Other than simply watching or listening to birds, birders also take notes on their observations, identify the birds they see, and share their findings with other bird enthusiasts. Birders would observe birds’ appearance and behavior. Because there are a massive number of bird species in different regions, birders will not run out of things to be excited by.</blockquote>` },
+                            { "id": "ch1-u3-s5", "title": "Section 5 - Report", "content": `<h4>a. Look at the steps of writing a report in the left column. Put the steps into a good order by numbering the boxes. Then, match the steps with the correct description in the right column by drawing lines.</h4><table><thead><tr><th>Steps of writing a report</th><th>Description</th></tr></thead><tbody><tr><td>Gathering Information</td><td>We collect information by reading references and making observations.</td></tr><tr><td>Organizing Information</td><td>We categorize our information into relevant groups</td></tr><tr><td>Writing the draft</td><td>We write the report into a draft.</td></tr><tr><td>Revising and Editing the draft</td><td>We check our draft. Then, we revise and edit our drafts.</td></tr><tr><td>Publishing your work</td><td>We publish our written report as a printed assignment to submit to our teacher. We can also publish our work on social media.</td></tr></tbody></table><h4>b. Galang and friends are preparing a report about birds. What do you think they should do at every step of making the report? Write them.</h4><ul><li>Gathering information:</li><li>Organizing information:</li><li>Writing the draft:</li><li>Revising and editing the draft:</li><li>Publishing the work:</li></ul>` },
+                            { "id": "ch1-u3-s6", "title": "Section 6 - Writing", "content": `<h4>Look at the fact sheet about Bali starlings. Then, Write a sentence for every point in the infographics. Number 1 has been done for you. You can use passive voice.</h4><ul><li><strong>Threats:</strong> Poaching for illegal songbird trade. This is made worse by habitat loss.</li><li><strong>Distribution:</strong> Northwest Bali, with a small population introduced onto the small island of Nusa Penida..</li><li><strong>Habitat:</strong> Forest edges including open shrub savannas and flooded savanna woodlands.</li><li><strong>Diet/Feeding:</strong> Seeds, insects, fruits and occasionally small reptiles.</li><li><strong>Social behaviour:</strong> They’re monogamous, so form long term pair-bond which are strengthened by mutual preening and displays.</li><li><strong>Males and females:</strong> There’s no obvious difference between males and females, although male crest feather tend to be slightly longer.</li><li><strong>Lifespan:</strong> 5 years in the wild, but can live for up to 15 years in captivity.</li><li><strong>Number of young:</strong> Clutches often have 2-3 eggs, but normally only 1 survives</li><li><strong>Interesting fact:</strong> The bali starling is the national bird of Bali. Nearly extinct in the wild, breeding and reintroduction programmes saved occurrences.</li></ul>` },
+                            { "id": "ch1-u3-s7", "title": "Your Turn", "content": `<h4>Write a report text about a bird by following the steps below.</h4><h4>a. Planning and brainstorming</h4><ol><li>Observe birds around your neighborhood area.</li><li>Choose and observe one type of bird.</li><li>Make a general note about the bird.</li></ol><h4>b. Outlining and drafting</h4><p>Complete the fact file about your selected bird.</p><ul><li>Name of bird: ____________________</li><li>What is it?</li><li>To what other species is it related?</li><li>What does it look like?</li><li>Where does it live?</li><li>How does it move?</li><li>What does it eat?</li><li>Is it endangered?</li><li>What are its predators?</li></ul><h4>c. Writing and editing</h4><p>Write your draft of the report text based on the notes in 7a. Then, edit your draft.</p><h4>d. Proofreading</h4><p>When you finish writing your report, show your work to a classmate. Let your classmate read your work and give you feedback on the language and content.</p>` },
+                            { "id": "ch1-u3-s8", "title": "Section 8 - Fun Time", "content": `<h4>Play a guessing game by following the instructions below.</h4><ol><li>Make a group of five or six.</li><li>Prepare a list of words related to the bird’s body parts.</li><li>The first group chooses another group to guess a word from the list.</li><li>The first group should give the first letter of the word for the clue. The first group should also give a description of the word (It can be the function of the body part).</li><li>The opponent’s group must try to guess the body part using the clues in 10 seconds.</li><li>If the opponent group can guess the word, the opponent team gets 10 points. If they fail, the first group gets 10 points.</li><li>After that, the second group does the same thing to play the game.</li><li>The team who gets the most points wins the game.</li></ol>` },
+                            { "id": "ch1-u3-s9", "title": "Section 9 - Enrichment", "content": `<h4>Choose one of the two options below to make a post in your social media. Then, see how many ‘likes’ you get from your post and your friends’ comments about your post.</h4><ol type='a'><li>Post a picture of a local bird and make a short report about the bird as a caption.</li><li>Post a short video of a local bird and make a spoken report about the bird.</li></ol>` }
+                        ]
+                    },
+                    {
+                        "id": "ch1-u4",
+                        "title": "Unit 4: Pengembangan Materi Ajar",
+                        "sections": [
+                            { "id": "ch1-u4-s1", "title": "Section 1 - Fokus: Noun Groups, Possessive Adjectives & Kalimat Pasif", "content": `</li></ol><h3>1. Noun Groups (Kelompok Kata Benda): Deskripsi yang Lebih Detail</h3><h4>Penjelasan:</h4><p>Dalam Chapter 1, kita belajar mendeskripsikan hewan menggunakan noun groups. Ini adalah cara untuk memberikan informasi lebih banyak tentang suatu benda (dalam hal ini, hewan) dengan menambahkan kata sifat (adjectives) sebelum kata benda (noun).</p><h4>Pola:</h4><p>Article (a/an/the) + Adjective 1 + Adjective 2 + ... + Noun</p><h4>Contoh:</h4><ul><li>A long-nosed monkey</li><li>The reddish-brown monkey</li><li>A strong, large, black gorilla</li></ul><h4>Latihan:</h4><p>Lengkapi deskripsi berikut dengan kata sifat yang sesuai:</p><ol><li>The _______ (size) _______ (color) Komodo dragon.</li><li>A _______ (texture) _______ (color) orangutan hair.</li><li>The _______ (characteristic) _______ (origin) Bali Starling.</li></ol><h3>2. Possessive Adjectives (Kata Sifat Kepemilikan): Menunjukkan Ciri Khas</h3><h4>Penjelasan:</h4><p>Kita menggunakan possessive adjectives untuk menunjukkan bahwa sesuatu adalah milik atau merupakan bagian dari suatu hewan.</p><h4>Pola:</h4><p>Subject + Possessive Adjective + Noun (ciri khas)</p><h4>Tabel Possessive Adjectives:</h4><table><thead><tr><th>Subject</th><th>Possessive Adjective</th><th>Contoh Kalimat</th></tr></thead><tbody><tr><td>I</td><td>My</td><td>I like my Bekantan Plushie</td></tr><tr><td>You</td><td>Your</td><td>Your Bekantan drawing is good</td></tr><tr><td>He</td><td>His</td><td>The Bekantan His nose is unique</td></tr><tr><td>She</td><td>Her</td><td>The Bali Starling. Her feathers are white</td></tr><tr><td>It</td><td>Its</td><td>The hornbill Its laugh is unique</td></tr><tr><td>We</td><td>Our</td><td>The animals. They are our responsibility</td></tr><tr><td>They</td><td>Their</td><td>The Bekantans their habitat is at risk</td></tr></tbody></table><h4>Latihan:</h4><p>Lengkapi kalimat berikut dengan possessive adjectives yang tepat:</p><ol><li>The orangutan eats _______ favorite fruit. (dia laki-laki)</li><li>I read a book about Bekantan. _______ information is very useful. (buku)</li><li>We must protect the animals. _______ habitat is important. (kita)</li></ol><h3>3. Kalimat Pasif (Passive Voice): Fokus pada Aksi</h3><h4>Penjelasan:</h4><p>Dalam kalimat pasif, fokusnya adalah pada aksi atau kejadian, bukan pada siapa yang melakukan aksi tersebut. Ini berguna ketika kita ingin menekankan fakta atau proses.</p><h4>Pola:</h4><p>Object + is/are/was/were + past participle (kata kerja bentuk ketiga)</p><h4>Contoh:</h4><ul><li>The orangutans' habitat is threatened by deforestation.</li><li>Bekantan is used as the icon of Banjarmasin.</li></ul><h4>Latihan:</h4><p>Ubah kalimat berikut menjadi kalimat pasif:</p><ol><li>People hunt helmeted hornbills.</li><li>Deforestation destroys orangutans' habitat.</li><li>The conservationists protect the Bali Starlings.</li></ol><h3>Latihan Gabungan:</h3><p>Buatlah paragraf pendek (3-5 kalimat) tentang salah satu fauna Indonesia yang dipelajari di Chapter 1 (Bekantan, Orangutan, Gorilla, atau Burung Cendrawasih). Gunakan noun groups, possessive adjectives, dan kalimat pasif dalam deskripsi Anda.</p>` }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "ch2",
+                "title": "Chapter 2: Taking Trips",
+                "units": [
+                    {
+                        "id": "ch2-u1",
+                        "title": "Unit 1: Going to a National Park",
+                        "sections": [
+                            { "id": "ch2-u1-s1", "title": "Section 1 - Say What You Know", "content": `<h4>Look at the picture of Lestari National Park. Have you ever visited a national park before? What can you see inside a national park?</h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/Lestari%20National%20Park.png" width="75%">` },
+                            { "id": "ch2-u1-s2", "title": "Section 2 - Listening", "content": `<h4>a. Listen to Audio 2.1. Galang and Monita are talking about their trip to Lestari National Park. Complete their conversation with the correct verbs below.</h4><p>saw - took - visited - heard - learned</p><h4><audio controls class="w-full mt-2" src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/Chapter%202%20_%20Unit%201%20_%20Section%202a%20_%20Audio%202.1.mp3"></h3><iframe src="https://docs.google.com/gview?url=https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/English%20for%20Nusantara-Worksheet%20Kelas%209-7.pdf&embedded=true" width="100%" height="600px" style="border: none;"></iframe></h4><h4>b. Based on the dialogue, answer the questions.</h4><ol><li>Where did Galang and Monita go yesterday?<br>They went to …. a. national park b. orchid park c. forest d. photo booth</li><li>What did Monita do when she saw some rare plants?<br>She … a. picked the rare plants. b. watered the plants c. took photos of the rare plants. d. gave the rare plants to Galang.</li><li>What did Ibu Ida give to Galang?<br>He gave … a. a rare plant. b. a black orchid. c. a rare plant. d. a map.</li><li>Who saw the black orchid?<br>a. Monita b. Andre c. Galang d. Ibu Ida</li><li>How was the black orchid?<br>It was… a. lucky. b. smelly. c. beautiful. d. funny.</li></ol>` },
+                            { "id": "ch2-u1-s3", "title": "Section 3 - Speaking", "content": `<h4>a. Find the meanings of the words with your classmates. Then, match the words with the suitable situation in Comic Strip 2.2</h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/Comic%20Strip%202.2.jpg"></p><h4>b. Describe the situation in the comic. Say what happened on the trip. Use the suitable words in Worksheet 2.2 to help you make the description. Number one has been done for you.</h4><ol><li>Pak Romy and his students (go) on a trip. -> Pak Romy and his students went on a trip.</li><li>Pak Romy and his students (see) some plants.</li><li>Monita (observe) some plants.</li><li>Monita (take notes) about the plants on her clipboard.</li><li>Pak Romy, Galang and Monita (get into) the bus to go back to school.</li></ol>` },
+                            { "id": "ch2-u1-s4", "title": "Section 4 - Language Focus", "content": `<h4>a. Study how to make questions and negative sentences using past tense.</h4><p>Sometimes we need to ask about people’s experiences in the past. In this case, we can make questions using past tense. For example, we can ask:</p><ul><li>Question: Did you go to the national park?<br>Answer: Yes, I did.</li><li>Question: When did you go to the national park?<br>Answer: I went there a week ago.</li><li>Question: How did you go there?<br>Answer: I went there by bus.</li></ul><h4>b. Construct questions with the words provided below.</h4><ol><li>she/go/for a school trip/last month -> Did she go for a school trip last month?</li><li>where/the students/go/for a school trip</li><li>what/they/see/at the national park</li><li>how/they/go/to the national park</li><li>they/take notes/about the plants</li><li>when/they/finish/the trip</li></ol><h4>c. Construct negative sentences with the words provided below.</h4><ol><li>She/go/to the national park -> She did not go to the national park.</li><li>They/go/by car</li><li>She/take note/about the flowers</li><li>He/bring/ a clipboard</li><li>It/rain/at the national park</li><li>He/write/ a report about the trip</li></ol>` }
+                        ]
+                    },
+                    {
+                        "id": "ch2-u2",
+                        "title": "Unit 2: What an Experience!",
+                        "sections": [
+                            { "id": "ch2-u2-s1", "title": "Section 1 - Say What You Know", "content": `<h4>Look at the picture and answer the questions.</h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/poster%20kompetisi.png" width="25%""><h4>Questions</h4><ol type='a'><li>What is picture about?</li><li>Have you ever won such a competition? Tell us.</li><li>Have you ever been to the beach?</li><li>What do people usually do at the beach?</li></ol>` },
+                            { "id": "ch2-u2-s2", "title": "Section 2 - Viewing", "content": `<h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/komik%20galang.jpg"><h4>Galang posted his photos on his social media. Read the captions below the photos and answer the questions.</h4><h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/gambar%20galang.jpg"><h4><https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/gambar%20galang%202.jpg"><h4>Questions</h4><ol><li>What was the event?</li><li>Who went there?</li><li>When did it happen?</li><li>Where did the writer go?</li><li>Why did he go there?</li><li>What did the writer do there?</li><li>How did the writer feel?</p>` },
+                            { "id": "ch2-u2-s3", "title": "Section 3 - Reading", "content": `<h4>a. Read Galang’s story about his holiday to Karimunjawa. Then, mark T if the statement is True according to the passage, and F if the statement is False.</h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/blog%20galang.jpg"><h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/latihan%20T%20or%20F.jpg"><h4>Word Box</h4><p>depart (base verb)/departed (past verb): berangkat<br>pack (base verb)/packed (past verb): mengemas, berkemas<br>excited: bersemangat, senang, gembira<br>north : utara<br>thrilling: mendebarkan, menggembirakan<br>to spend more time: memiliki/menghabiskan waktu lebih banyak<br>coral reefs: terumbu karang<br>reasonable price: harga yang wajar<br>it takes longer: memerlukan waktu yang lebih lama</p><h4>b. Complete Worksheet 2.14 based on Galang’s story.</h4><table><thead><tr><th>Day</th><th>No.</th><th>Answers</th></tr></thead><tbody><tr><td>Day 1</td><td>1.</td><td>departed from Jepara</td></tr><tr><td></td><td>2.</td><td>went to the hotel to have lunch</td></tr><tr><td></td><td>3.</td><td>_____________</td></tr><tr><td></td><td>4.</td><td>_____________</td></tr><tr><td></td><td>5.</td><td>_____________</td></tr><tr><td></td><td>6.</td><td>_____________</td></tr><tr><td>Day 2</td><td>7.</td><td>_____________</td></tr><tr><td></td><td>8.</td><td>_____________</td></tr><tr><td></td><td>9.</td><td>_____________</td></tr><tr><td></td><td>10.</td><td>_____________</td></tr><tr><td></td><td>11.</td><td>_____________</td></tr><tr><td></td><td>12.</td><td>_____________</td></tr></tbody></table>` }
+                        ]
+                    },
+                    {
+                        "id": "ch2-u3",
+                        "title": "Unit 3: My Underwater Adventure",
+                        "sections": [
+                            { "id": "ch2-u3-s1", "title": "Section 1 - Say What You Know", "content": `<h4>Look at Picture 2.8 and then answer the questions on the next page.</h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/menyelam.jpg"><h4>Questions</h4><ol type='a'><li>Say three things that you see from picture</li><li>What do you think about the sky and the water?</li><li>What do people do in the pictures?</li></ol>` },
+                            { "id": "ch2-u3-s2", "title": "Section 2 - Reading", "content": `<h4>a. Draw a line to match the words and the pictures.</h4><p><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/alat%20snorkling.jpg"><h4></p><h4>b. Make predictions about Monita’s personal experience according to the pictures. Then, write down a sentence under each picture.</h4><h4><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/latihan%20menulis.jpg"></h4><h3>c. Read the following diary entry about Monita’s trip to Bunaken National Marine Park in Manado and then answer the questions that follow.</h4><div style="text-align: justify;"><h3>My first snorkeling experience</h3><p>Last semester, I was sent to Manado North Sulawesi to represent my school at a national storytelling competition. At the end of our stay there, all student participants and teachers were offered a free snorkeling trip to Bunaken National Marine Park.</p><p>Early in the morning, we left Manado harbor for Bunaken island by motorboat. It took us about 40 minutes to get there. We got off the motorboat with excitement and headed towards a snorkeling rental not far from the beach. Our tour guide helped us rent sets of snorkeling gears for all of us. At that time, I was not sure about using all the snorkeling gears. I didn’t dare to ask. Luckily, while I was struggling to put on the mask, the snorkel, and the fins, one of the participants approached me and offered help.</p><p>When we were all set, we began swimming from the beach to the snorkeling site. It took us only 5 minutes to see the amazing underwater world. The sky was blue and the water was clear so we had no trouble finding a beautiful house reef. I could observe a variety of corals and fishes. While I was swimming a little further down, I saw green sea turtles. I lost track of how many turtles I met along the way!</p><p>To finish off the day, we stopped by a local restaurant before returning to Manado. We enjoyed tuna, cakalang, and papaya leaves as our lunch. We were still eating when out of the blue a cat jumped on our table and stole my tuna. We were all shocked but then we laughed.</p><p>The snorkeling day trip was the most memorable experience I had with other students from across Indonesia. I was grateful.</p><h4>Questions</h4><ol type='a'><li>Who sent Monita to go snorkeling in Bunaken National Marine Park?</li><li>Why did Monita go to Manado?</li><li>When did Monita go for a snorkeling trip?</li><li>Who was with Monita during the snorkeling trip?</li><li>How did Monita and other students get to Bunaken island?</li><li>What were the snorkeling gears that Monita put on?</li><li> In paragraph 2, who helped Monita to put on the snorkeling gears?</li><li>What did Monita see underwater of Bunaken?</li><li> In paragraph 3, ind a phrase which has similar meanings with a place where corals live.</li><li>Why is it easy to ind a house reef when the sky is blue and the water is clear?</li><li>How did Monita think and feel about the snorkeling trip?</li></ol>` },
+                            { "id": "ch2-u3-s3", "title": "Section 3 - Language Focus", "content": `<h4>a. Study the following explanation about how to tell about two events that happened at the same time in the past.</h4><p>When we talk about two events that happened at the same time in the past, we combine two tenses.</p><img src="https://cdn.jsdelivr.net/gh/karanggetaskeren-pisan/aset-website/materi%20past%20tense.jpg"><div style="text-align: justify;"></h4>The first action is in the past continuous tense. That means, the action in the above sentence, swimming, took place over a period of time. Saw green sea turtle is in the simple past tense and it is the single action. We can understand that Monita started swimming before she saw green sea turtles. When we combine the two sentences using past continuous and past simple, we sometimes use the conjunctions while or when.</p><h4>b. Underline the first actions in these sentences.</h4><ol><li>While I was struggling to put on the mask, the snorkel, and the fins</u>, one of the participants approached me and offered help.</li><li>When we arrived at the snorkeling site, many snorkelers were getting ready to start swimming.</li><li>When we departed from Manado harbor, I saw the sun was shining on the sea so brightly.</li><li>The birds were swooping when I tried to get off the motorboat.</li><li>The snorkeling rental was offering a 20% discount when we got there.</li><li>One student ate a lot while we were having lunch together at a local restaurant near the beach.</li><li>We were still eating when out of the blue a cat jumped on our table and stole my tuna.</li></ol><h4>c. Fill in the blanks with the past continuous or the past simple.</h4><ol><li>While we (drive) home, we (stop by) some local shops to buy souvenirs. -> While we <b>were driving</b> home, we <b>stopped by</b> some local shops to buy souvenirs.</li><li>A tour guide (talk) to other tourists when I (arrive) at the dive center.</li><li>The waiter (serve) the food for us when we (take) a photo.</li><li>My teacher (fall asleep) while we (travel) by motorboat.</li><li>The internet (go) down while I (browse) some information about Bunaken Marine Park.</li><li>We (stand) in line when they (announce) that the tickets for the ferry had sold out.</li></ol>` }
+                        ]
+                    },
+                    {
+                        "id": "ch2-u4",
+                        "title": "Unit 4: Pengembangan Materi Ajar",
+                        "sections": [
+                            { "id": "ch2-u4-s1", "title": "Section 1 - Fokus: Past Tense, Connectors, Past Continuous & Simple Past", "content": `</li></ol><h3>1. Past Tense (Bentuk Lampau): Menceritakan Pengalaman</h3><h4>Penjelasan:</h4><p>Past tense digunakan untuk menceritakan kejadian yang sudah selesai di masa lampau. Ada dua jenis past tense yang perlu diperhatikan:</p><ul><li><strong>Regular verbs (kata kerja beraturan):</strong> Tambahkan -ed di akhir kata kerja (misalnya: visited, walked, played).</li><li><strong>Irregular verbs (kata kerja tidak beraturan):</strong> Memiliki bentuk lampau yang berbeda (misalnya: go → went, see → saw, eat → ate).</li></ul><h4>Latihan:</h4><p>Ubahlah kata kerja di dalam kurung ke bentuk lampau yang tepat:</p><ol><li>We (see) _______ many interesting animals at the zoo.</li><li>She (eat) _______ delicious seafood at the restaurant.</li><li>They (play) _______ beach volleyball all afternoon.</li></ol><h3>2. Connectors (Kata Penghubung): Menghubungkan Ide</h3><h4>Penjelasan:</h4><p>Connectors digunakan untuk menghubungkan dua ide atau peristiwa dalam sebuah kalimat atau paragraf, sehingga cerita menjadi lebih lancar dan mudah dipahami.</p><h4>Contoh Connectors dan Artinya:</h4><ul><li><strong>Once</strong> (Setelah)</li><li><strong>As soon as</strong> (Segera setelah)</li><li><strong>Before</strong> (Sebelum)</li><li><strong>After</strong> (Setelah)</li><li><strong>Then</strong> (Kemudian)</li></ul><h4>Latihan:</h4><p>Hubungkan kedua kalimat berikut menggunakan connector yang tepat:</p><ol><li>We arrived at the beach. We set up our umbrella. (After)</li><li>I finished swimming. I took a shower. (As soon as)</li><li>We had lunch. We went to explore the island. (Then)</li></ol><h3>3. Past Continuous & Simple Past: Peristiwa Bersamaan</h3><h4>Penjelasan:</h4><p>Kita menggunakan kombinasi past continuous dan simple past untuk menceritakan dua peristiwa yang terjadi di waktu yang bersamaan di masa lampau.</p><h4>Pola:</h4><ul><li>While + Subject + was/were + verb-ing, Subject + verb (simple past)</li><li>When + Subject + verb (simple past), Subject + was/were + verb-ing</li></ul><h4>Latihan:</h4><p>Lengkapi kalimat berikut dengan bentuk kata kerja yang tepat (past continuous atau simple past):</p><ol><li>While I _______ (walk) along the beach, I _______ (find) a beautiful seashell.</li><li>When we _______ (arrive) at the hotel, it _______ (rain) heavily.</li><li>They _______ (swim) in the pool when it _______ (start) to thunder.</li></ol>` }
+                        ]
+                    }
+                ]
+            }
+        ];
+        
+        // --- DOM ELEMENTS ---
+        const navigationMenu = document.getElementById('navigation-menu');
+        const dashboardView = document.getElementById('dashboard-view');
+        const contentView = document.getElementById('content-view');
+        const contentDisplay = document.getElementById('content-display');
+        const historyPanel = document.getElementById('history-content');
+        const backToDashboardBtn = document.getElementById('back-to-dashboard');
+        
+        // --- STATE & HISTORY MANAGEMENT ---
+        let teachingHistory = JSON.parse(localStorage.getItem('teachingHistoryAppV2')) || {};
+        let accordionState = JSON.parse(localStorage.getItem('accordionStateApp')) || {};
+
+        function updateHistory(itemId, itemTitle, itemType, parentInfo = {}) {
+            teachingHistory = JSON.parse(localStorage.getItem('teachingHistoryAppV2')) || {};
+            if (teachingHistory[itemId]) {
+                delete teachingHistory[itemId];
+            } else {
+                teachingHistory[itemId] = { id: itemId, title: itemTitle, type: itemType, ...parentInfo, timestamp: new Date().toISOString() };
+            }
+            localStorage.setItem('teachingHistoryAppV2', JSON.stringify(teachingHistory));
+            updateHistoryPanel();
+        }
+
+        function saveAccordionState() {
+            localStorage.setItem('accordionStateApp', JSON.stringify(accordionState));
+        }
+
+        function restoreAccordionState() {
+            for (const id in accordionState) {
+                if (accordionState[id]) {
+                    const detailsElement = document.getElementById(id);
+                    if (detailsElement) detailsElement.open = true;
+                }
+            }
+        }
+
+        function updateHistoryPanel() {
+            const historyItems = Object.values(teachingHistory);
+            if (historyItems.length === 0) {
+                historyPanel.innerHTML = '<p>Belum ada histori. Silakan pilih sebuah section atau tugas dan tandai sebagai selesai.</p>';
+                return;
+            }
+            historyItems.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+            const latestItem = historyItems[0];
+            const date = new Date(latestItem.timestamp);
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' };
+            const formattedDate = date.toLocaleDateString('id-ID', options);
+            let contextTitle = '';
+            if (latestItem.type === 'sub-section' && latestItem.sectionTitle) {
+                contextTitle = `<p class="text-sm text-slate-500">${latestItem.chapterTitle} / ${latestItem.unitTitle} / ${latestItem.sectionTitle}</p>`;
+            } else if (latestItem.type === 'section') {
+                contextTitle = `<p class="text-sm text-slate-500">${latestItem.chapterTitle} / ${latestItem.unitTitle}</p>`;
+            }
+            historyPanel.innerHTML = `
+                <p class="font-semibold text-indigo-600 dark:text-indigo-400 text-lg">${latestItem.title}</p>
+                ${contextTitle}
+                <p class="text-xs text-slate-400 mt-2">Ditandai pada: ${formattedDate}</p>
+            `;
+        }
+        
+        // --- RENDERING FUNCTIONS ---
+        function renderNavigation() {
+            navigationMenu.innerHTML = '';
+            bookData.forEach(chapter => {
+                const chapterElement = document.createElement('div');
+                chapterElement.innerHTML = `
+                    <details class="group" id="${chapter.id}">
+                        <summary class="flex items-center justify-between p-2 rounded-lg cursor-pointer hover:bg-slate-100 transition-colors">
+                            <span class="font-medium text-slate-700">${chapter.title}</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4 text-slate-500 group-open:rotate-90 transition-transform"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+                        </summary>
+                        <div class="pl-4 mt-1 space-y-1">
+                            ${chapter.units.map(unit => `
+                                <details class="group/unit" id="${unit.id}">
+                                    <summary class="flex items-center justify-between p-2 rounded-lg cursor-pointer hover:bg-slate-100 transition-colors">
+                                        <span class="text-sm text-slate-600">${unit.title}</span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4 text-slate-500 group-open/unit:rotate-90 transition-transform"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+                                    </summary>
+                                    <div class="pl-4 mt-1 border-l-2 border-slate-200">
+                                        ${unit.sections.map(section => `<a href="#" class="block p-2 text-sm text-slate-500 rounded-md hover:bg-indigo-50 hover:text-indigo-700 transition-colors" data-section-id="${section.id}">${section.title}</a>`).join('')}
+                                    </div>
+                                </details>
+                            `).join('')}
+                        </div>
+                    </details>
+                `;
+                navigationMenu.appendChild(chapterElement);
+            });
+        }
+
+        function renderContent(sectionId) {
+            let sectionData, unitData, chapterData;
+            for (const chapter of bookData) {
+                for (const unit of chapter.units) {
+                    const foundSection = unit.sections.find(s => s.id === sectionId);
+                    if (foundSection) { [sectionData, unitData, chapterData] = [foundSection, unit, chapter]; break; }
+                }
+                if (sectionData) break;
+            }
+
+            if (sectionData) {
+                const isSectionChecked = teachingHistory[sectionId] ? 'checked' : '';
+                contentDisplay.innerHTML = `
+                    <div class="flex items-start justify-between mb-4 flex-wrap gap-4">
+                        <div>
+                            <h2 class="text-2xl font-bold text-slate-800">${sectionData.title}</h2>
+                            <p class="text-sm text-slate-500">${chapterData.title} / ${unitData.title}</p>
+                        </div>
+                        <label class="flex items-center gap-2 cursor-pointer text-sm p-2 rounded-lg transition-colors ${isSectionChecked ? 'bg-green-100 text-green-800' : 'bg-slate-100 hover:bg-slate-200'}">
+                            <input type="checkbox" class="section-checkbox w-5 h-5 accent-indigo-600" data-section-id="${sectionData.id}" data-section-title="${sectionData.title}" data-unit-title="${unitData.title}" data-chapter-title="${chapterData.title}" ${isSectionChecked}>
+                            <span>Tandai Seluruh Section Selesai</span>
+                        </label>
+                    </div>
+                    <hr class="my-6 border-slate-200"><article class="prose max-w-none prose-slate dark:prose-invert">${sectionData.content}</article>`;
+                
+                const subHeaders = contentDisplay.querySelectorAll('.prose h4');
+                subHeaders.forEach((h4, index) => {
+                    const subId = `${sectionData.id}-sub${index + 1}`;
+                    const subTitle = h4.textContent.trim();
+                    const isSubChecked = teachingHistory[subId] ? 'checked' : '';
+
+                    const checkboxLabel = document.createElement('label');
+                    checkboxLabel.className = `flex items-center gap-2 my-3 p-2 rounded-lg text-sm transition-colors cursor-pointer ${isSubChecked ? 'bg-green-100 text-green-700' : 'bg-slate-100 hover:bg-slate-200'}`;
+                    
+                    const checkboxHTML = `<input type="checkbox" class="manual-checkbox w-4 h-4 accent-indigo-600" data-task-id="${subId}" data-task-title="${subTitle}" ${isSubChecked}><span>Tandai Selesai</span>`;
+                    checkboxLabel.innerHTML = checkboxHTML;
+                    h4.insertAdjacentElement('afterend', checkboxLabel);
+                });
+
+                dashboardView.classList.add('hidden');
+                contentView.classList.remove('hidden');
+                contentView.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+        
+        function highlightActiveSection(activeSectionId) {
+            navigationMenu.querySelectorAll('a[data-section-id]').forEach(a => a.classList.remove('bg-indigo-100', 'text-indigo-700', 'font-semibold'));
+            navigationMenu.querySelectorAll('summary').forEach(s => s.classList.remove('bg-slate-100', 'font-semibold'));
+            const activeLink = navigationMenu.querySelector(`a[data-section-id="${activeSectionId}"]`);
+            if (activeLink) {
+                activeLink.classList.add('bg-indigo-100', 'text-indigo-700', 'font-semibold');
+                const unitDetails = activeLink.closest('details.group\\/unit');
+                if (unitDetails) {
+                    unitDetails.open = true;
+                    unitDetails.querySelector('summary').classList.add('bg-slate-100', 'font-semibold');
+                    const chapterDetails = unitDetails.closest('details.group');
+                    if (chapterDetails) {
+                        chapterDetails.open = true;
+                        chapterDetails.querySelector('summary').classList.add('bg-slate-100', 'font-semibold');
+                    }
+                }
+            }
+        }
+        
+        // --- FITUR BARU: TEMA & LAYAR PENUH ---
+        function setupViewControls() {
+            const htmlEl = document.documentElement;
+            const themeToggleBtn = document.getElementById('theme-toggle-btn');
+            const fullscreenBtn = document.getElementById('fullscreen-btn');
+            const sunIcon = document.getElementById('theme-icon-sun');
+            const moonIcon = document.getElementById('theme-icon-moon');
+            const enterFullscreenIcon = document.getElementById('fullscreen-icon-enter');
+            const exitFullscreenIcon = document.getElementById('fullscreen-icon-exit');
+
+            // Logika Tema Terang/Gelap
+            themeToggleBtn.addEventListener('click', () => {
+                htmlEl.classList.toggle('dark');
+                const isDarkMode = htmlEl.classList.contains('dark');
+                localStorage.setItem('theme', isDarkMode ? 'dark' : 'light');
+                sunIcon.classList.toggle('hidden', isDarkMode);
+                moonIcon.classList.toggle('hidden', !isDarkMode);
+            });
+
+            // Memuat tema yang tersimpan
+            if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                htmlEl.classList.add('dark');
+                sunIcon.classList.add('hidden');
+                moonIcon.classList.remove('hidden');
+            }
+
+            // Logika Layar Penuh
+            fullscreenBtn.addEventListener('click', () => {
+                if (!document.fullscreenElement) {
+                    htmlEl.requestFullscreen().catch(err => {
+                        console.error(`Error attempting to enable full-screen mode: ${err.message} (${err.name})`);
+                    });
+                } else {
+                    if (document.exitFullscreen) {
+                        document.exitFullscreen();
+                    }
+                }
+            });
+
+            document.addEventListener('fullscreenchange', () => {
+                const isFullscreen = !!document.fullscreenElement;
+                enterFullscreenIcon.classList.toggle('hidden', isFullscreen);
+                exitFullscreenIcon.classList.toggle('hidden', !isFullscreen);
+            });
+        }
+
+
+        // --- EVENT LISTENERS ---
+        navigationMenu.addEventListener('click', (e) => {
+            const link = e.target.closest('a[data-section-id]');
+            if (link) { e.preventDefault(); renderContent(link.dataset.sectionId); highlightActiveSection(link.dataset.sectionId); }
+        });
+
+        navigationMenu.addEventListener('toggle', (e) => {
+            if (e.target.tagName === 'DETAILS' && e.target.id) { accordionState[e.target.id] = e.target.open; saveAccordionState(); }
+        }, true);
+
+        backToDashboardBtn.addEventListener('click', () => {
+            contentView.classList.add('hidden');
+            dashboardView.classList.remove('hidden');
+            highlightActiveSection(null);
+        });
+
+        contentDisplay.addEventListener('change', (e) => {
+            const target = e.target;
+            const label = target.closest('label');
+            if (!target.classList.contains('manual-checkbox') && !target.classList.contains('section-checkbox')) return;
+
+            const sectionCheckbox = contentDisplay.querySelector('.section-checkbox');
+            const parentInfo = { chapterTitle: sectionCheckbox.dataset.chapterTitle, unitTitle: sectionCheckbox.dataset.unitTitle, sectionTitle: sectionCheckbox.dataset.sectionTitle };
+
+            if (target.classList.contains('section-checkbox')) {
+                updateHistory(target.dataset.sectionId, target.dataset.sectionTitle, 'section', { chapterTitle: target.dataset.chapterTitle, unitTitle: target.dataset.unitTitle });
+            }
+            if (target.classList.contains('manual-checkbox')) {
+                updateHistory(target.dataset.taskId, target.dataset.taskTitle, 'sub-section', parentInfo);
+            }
+            if (label) {
+                if (target.checked) {
+                    label.classList.add('bg-green-100', 'text-green-700');
+                    label.classList.remove('bg-slate-100', 'hover:bg-slate-200');
+                } else {
+                    label.classList.remove('bg-green-100', 'text-green-700');
+                    label.classList.add('bg-slate-100', 'hover:bg-slate-200');
+                }
+            }
+        });
+
+        // --- INITIALIZATION ---
+        document.addEventListener('DOMContentLoaded', () => {
+            renderNavigation();
+            restoreAccordionState(); 
+            updateHistoryPanel();
+            setupViewControls(); // Memanggil fungsi untuk fitur baru
+            
+            const historyItems = Object.values(teachingHistory);
+            if (historyItems.length > 0) {
+                historyItems.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+                const latestItem = historyItems[0];
+                let sectionToOpenId = latestItem.type === 'section' ? latestItem.id : latestItem.id.split('-sub')[0];
+                if (sectionToOpenId) { renderContent(sectionToOpenId); highlightActiveSection(sectionToOpenId); }
+            }
+        });
+    </script>
+</body>
+</html>
